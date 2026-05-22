@@ -1,2 +1,15 @@
-# AI-ChatBot-Project
-Developed an AI chatbot using Python capable of handling user queries and basic conversational responses.
+# AI ChatBot Project
+
+This is a beginner AI chatbot project developed using Python.
+
+## Features
+- Responds to user queries
+- Beginner-friendly chatbot
+- Basic conversational AI
+
+## Technologies Used
+- Python
+- AI Concepts
+
+## Author
+Rohit Gupta
